@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+body{
+background-color: rgb(186, 210, 231);
+}
+.contaner{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* height: 80vh; */
+    
+}
+.content{
+    text-align: center;
+}
+.content h1{
+    margin-block: 20px;
+    text-align: center;
+}
+.my-input{
+    width: 280px;
+    padding: 10px;
+    outline: none;
+    font-size: 16px;
+    border: none;
+}
+.btn{
+    padding: 12px;
+    outline: none;
+    border: none;
+    background-color: rgb(29, 160, 29);
+    cursor: pointer;
+    color: white;
+    transition: 0.2s all;
+}
+.btn:hover{
+     background-color: rgb(5, 122, 5)
+}
+.item{
+    width: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    margin-block: 20px;
+    padding:  10px;
+    border: 0.5px solid black;
+}
+.editing-btn{
+    padding: 8px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+.green{
+    color: rgb(5, 122, 5);
+}
+.red{
+    color: red;
+}
